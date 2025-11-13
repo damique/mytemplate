@@ -1,0 +1,85 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    font-family: "Red Hat Display", sans-serif;
+}
+
+section {
+    max-width: 1130px; /*максимальная ширина блока*/
+    max-height: 400px;
+    margin: 0 auto; /*обнуляем отступы*/
+    
+}
+
+.pict {
+    width: 50%;
+    display: flex;
+        
+}
+
+.text {
+    display: flex;
+    padding-top: 22px;
+    padding-right: 30px;
+}
+
+.title1 {
+    padding-top: 15px;
+    padding-left: 20px;
+}
+
+.sect2 {
+    padding-top: 50px;
+    display: flex;
+}
+
+h3 {
+    font-size: 24px;
+    font-weight: 500;
+}
+
+p {
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.sect3 {
+    display: flex;
+}
+
+h1 {
+    font-size: 18;
+    font-weight: 400;
+    color: #8643DC;
+}
+
+h2 {
+    padding-top: 15px;
+    color: #25202F;
+    width: 247px;
+    font-size: 36;
+    font-weight: bold;
+}
+
+.img4 {
+    padding-top: 10px;
+}
+
+@media(max-width:765px) {
+    section {
+        flex-direction: column;
+    }
+
+    .pict,
+    .text {
+        width: 100%;
+    }
+    .text {
+        order: -1;
+    }
+}
+
